@@ -1,10 +1,11 @@
-# Panel de demurrage CCTI
+# Panel de demurrage — demo pública
 
-Vista operativa del estado de demurrage de los contenedores CCTI.
+Vista operativa del estado de demurrage de contenedores, como vitrina de proyecto (orden de Seba, 02-12-2026: GitHub es carta de presentación, queda público, pero con datos anónimos).
 
-**Los datos están cifrados (AES-256-GCM).** Este repositorio solo contiene el
-bloque cifrado; sin la clave no se puede leer nada. La clave no está acá y no se
-envía a ningún servidor: el descifrado ocurre en el navegador de quien la ingresa.
+**⚠️ DATOS ANONIMIZADOS.** Este panel es una DEMO: los nombres de clientes, contenedores y naves son ficticios y se regeneran de forma estable en cada corrida. Nunca contiene datos reales de ninguna operación.
 
 - `index.html` — panel (cliente)
-- `datos.enc.json` — datos cifrados
+- `datos.enc.json` — datos cifrados (AES-256-GCM) de la demo anonimizada
+- `huella.txt` — huella de contenido para evitar commits vacíos
+
+**Cómo se alimenta:** 4 fuentes (Ziyu, correos, Kargotools, EIR) → colector → anonimizador → cifrado → publicación. El paso `anonimizar.py` convierte los datos reales en ficticios antes de publicarlos; los datos reales jamás salen de la máquina donde opera.
